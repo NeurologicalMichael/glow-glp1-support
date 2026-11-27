@@ -1,0 +1,14 @@
+name: Arrange a private conversation
+description: Request a private support channel without posting the details.
+title: "[Glow] Private contact request"
+body:
+  - type: markdown
+    attributes:
+      value: "This ticket is public. Only request a private conversation here. Do not post your email, account identifier, health details, or other private information. The maintainer will arrange a suitable private channel."
+  - type: checkboxes
+    id: request
+    attributes:
+      label: Request
+      options:
+        - label: Please help me arrange a private conversation about Glow.
+          required: true

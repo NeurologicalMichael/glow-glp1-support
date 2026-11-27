@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Subscription cancellation
+    url: https://support.apple.com/118428
+    about: Manage subscriptions through Apple.
+  - name: Account deletion steps
+    url: https://glow-glp1-support.waxenzinnia5.chatgpt.site/account-deletion/
+    about: Delete a signed-in Glow account in the app.

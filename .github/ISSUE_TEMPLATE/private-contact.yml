@@ -1,6 +1,6 @@
 name: Arrange a private conversation
 description: Request a private support channel without posting the details.
-title: "[Glow] Private contact request"
+title: "[GlowUp] Private contact request"
 body:
   - type: markdown
     attributes:
@@ -10,5 +10,5 @@ body:
     attributes:
       label: Request
       options:
-        - label: Please help me arrange a private conversation about Glow.
+        - label: Please help me arrange a private conversation about GlowUp.
           required: true

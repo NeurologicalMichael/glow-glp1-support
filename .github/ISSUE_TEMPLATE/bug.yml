@@ -1,6 +1,6 @@
 name: Bug or general support
 description: Report an issue without sharing personal information.
-title: "[Glow] "
+title: "[GlowUp] "
 body:
   - type: markdown
     attributes:
@@ -8,7 +8,7 @@ body:
   - type: input
     id: app_version
     attributes:
-      label: Glow version
+      label: GlowUp version
       description: The version/build shown in the app or iPhone Settings.
     validations:
       required: true

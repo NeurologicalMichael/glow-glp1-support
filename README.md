@@ -1,6 +1,6 @@
-# Glow support
+# GlowUp support
 
-This repository is the public support channel for **Glow: GLP-1 Tracker**. It contains support forms only. The iOS application source remains in a separate private repository.
+This repository is the public support channel for **GlowUp: GLP-1 Tracker**. It contains support forms only. The iOS application source remains in a separate private repository.
 
 [Get help and read the privacy policy](https://glow-glp1-support.waxenzinnia5.chatgpt.site/support/)
 
